@@ -3,17 +3,12 @@ package com.example.ui.i18n
 import androidx.compose.runtime.staticCompositionLocalOf
 import java.util.Locale
 
-enum class AppLanguage(val code: String, val nativeLabel: String, val shortCode: String) {
-    FR("fr", "Français", "FR"),
-    EN("en", "English", "EN");
-
-    val locale: Locale
-        get() = when (this) {
-            FR -> Locale.FRANCE
-            EN -> Locale.UK
-        }
-}
-
+val AppLanguage.locale: Locale
+    get() = when (this) {
+        AppLanguage.FR -> Locale.FRANCE
+        AppLanguage.EN -> Locale.UK
+    }
+    
 data class AppStrings(
     val language: AppLanguage,
     // Splash
