@@ -3462,9 +3462,10 @@ fun NewsDetailBottomSheet(
             Spacer(modifier = Modifier.height(16.dp))
             ArticleRichContent(news.content)
             Spacer(modifier = Modifier.height(24.dp))
-            if (!news.webUrl.isNullOrBlank()) {
+                        val articleWebUrl = news.webUrl
+            if (!articleWebUrl.isNullOrBlank()) {
                 OutlinedButton(
-                    onClick = { openExternalPdf(context, news.webUrl, strings.openDocFailed) },
+                    onClick = { openExternalPdf(context, articleWebUrl, strings.openDocFailed) },
                     shape = RoundedCornerShape(8.dp),
                     modifier = Modifier
                         .fillMaxWidth()
