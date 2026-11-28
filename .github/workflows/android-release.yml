@@ -66,6 +66,9 @@ jobs:
       - name: Rendre gradlew exécutable
         run: chmod +x ./gradlew
 
+      - name: Préparer le keystore debug
+        run: cp "$HOME/.android/debug.keystore" ./debug.keystore
+
       - name: Accepter les licences SDK Android
         run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses || true
 
