@@ -92,3 +92,4 @@ Les actualites et certains contenus peuvent etre charges depuis Supabase ou depu
 Si les donnees distantes sont indisponibles, l'application conserve des contenus de secours embarques afin de rester utilisable.
 
 > Import vérifié le 27/11/2026
+
