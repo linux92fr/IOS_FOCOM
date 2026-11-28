@@ -67,6 +67,7 @@ import com.example.ui.components.PrivacyPolicyAccessCard
 import com.example.ui.components.PrivacyPolicyDialog
 import com.example.ui.components.rememberNotificationPermissionState
 import com.example.ui.i18n.AppLanguage
+import com.example.ui.i18n.locale
 import com.example.ui.i18n.AppStrings
 import com.example.ui.i18n.LocalAppLanguage
 import com.example.ui.i18n.LocalAppStrings
