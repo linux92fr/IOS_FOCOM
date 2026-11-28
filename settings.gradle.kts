@@ -25,3 +25,4 @@ dependencyResolutionManagement {
 rootProject.name = "FOCOM ILIAD"
 
 include(":app")
+include(":shared")
